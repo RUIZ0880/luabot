@@ -1,0 +1,103 @@
+{
+  "embed": {
+    "title": "✦ 𝘈𝘜𝘛𝘖𝘙𝘖𝘓𝘌𝘚 · .lua ✦",
+    "description": "𝘙𝘦𝘢𝘤𝘤𝘪𝘰𝘯𝘢 𝘱𝘢𝘳𝘢 𝘰𝘣𝘵𝘦𝘯𝘦𝘳 𝘵𝘶𝘴 𝘳𝘰𝘭𝘦𝘴.\n𝘘𝘶𝘪𝘵𝘢 𝘭𝘢 𝘳𝘦𝘢𝘤𝘤𝘪𝘰́𝘯 𝘱𝘢𝘳𝘢 𝘳𝘦𝘵𝘪𝘳𝘢𝘳𝘭𝘰𝘴. 💜",
+    "color": "#9146FF",
+    "footer": "✦ .lua · 𝘌𝘓𝘐𝘎𝘌 𝘛𝘜 𝘌𝘚𝘛𝘐𝘓𝘖 ✦"
+  },
+  "roleMappings": [
+    {
+      "emoji": "👾",
+      "roleId": "1578622301350535349",
+      "roleName": "👾┃𝘍𝘙𝘌𝘌 𝘔𝘌𝘕𝘜",
+      "displayName": "𝘍𝘙𝘌𝘌 𝘔𝘌𝘕𝘜"
+    },
+    {
+      "emoji": "💻",
+      "roleId": "1433254048932298824",
+      "roleName": "💻┃𝘗𝘳𝘰𝘨𝘳𝘢𝘮𝘢𝘥𝘰𝘳",
+      "displayName": "𝘗𝘳𝘰𝘨𝘳𝘢𝘮𝘢𝘥𝘰𝘳"
+    },
+    {
+      "emoji": "🎮",
+      "roleId": "1578622065903276173",
+      "roleName": "🎮┃𝘔𝘌𝘕𝘜",
+      "displayName": "𝘔𝘌𝘕𝘜"
+    },
+    {
+      "emoji": "🔫",
+      "roleId": "1578626773275648040",
+      "roleName": "🔫┃𝘝𝘈𝘓𝘖𝘙𝘈𝘕𝘛",
+      "displayName": "𝘝𝘈𝘓𝘖𝘙𝘈𝘕𝘛"
+    },
+    {
+      "emoji": "💰",
+      "roleId": "1578628417329561811",
+      "roleName": "💰┃𝘙𝘖𝘉𝘙𝘜𝘕",
+      "displayName": "𝘙𝘖𝘉𝘙𝘜𝘕"
+    },
+    {
+      "emoji": "🔥",
+      "roleId": "1578628997355667590",
+      "roleName": "🔥┃𝘍𝘐𝘝𝘌𝘔",
+      "displayName": "𝘍𝘐𝘝𝘌𝘔"
+    },
+    {
+      "emoji": "👨🏻‍💻",
+      "roleId": "1578921322665476217",
+      "roleName": "👨🏻‍💻┃𝘏𝘢𝘤𝘬𝘦𝘳",
+      "displayName": "𝘏𝘢𝘤𝘬𝘦𝘳"
+    },
+    {
+      "emoji": "🔞",
+      "roleId": "1578918974635118682",
+      "roleName": "🔞┃-𝟣𝟪",
+      "displayName": "-𝟣𝟪"
+    },
+    {
+      "emoji": "🥂",
+      "roleName": "🥂┃+𝟣𝟪",
+      "displayName": "+𝟣𝟪"
+    },
+    {
+      "emoji": "🐦",
+      "roleName": "🐦┃ 𝘗𝘢𝘭𝘰𝘮𝘰",
+      "displayName": "𝘗𝘢𝘭𝘰𝘮𝘰"
+    },
+    {
+      "emoji": "🐯",
+      "roleName": "🐯┃𝘛𝘪𝘨𝘳𝘦",
+      "displayName": "𝘛𝘪𝘨𝘳𝘦"
+    },
+    {
+      "emoji": "🏳️‍🌈",
+      "roleName": "🏳️‍🌈┃𝘓𝘦𝘴𝘣𝘪𝘢𝘯𝘢",
+      "displayName": "𝘓𝘦𝘴𝘣𝘪𝘢𝘯𝘢"
+    },
+    {
+      "emoji": "🌈",
+      "roleName": "🏳️‍🌈┃𝘎𝘢𝘺",
+      "displayName": "𝘎𝘢𝘺"
+    },
+    {
+      "emoji": "🚺",
+      "roleName": "🗿┃𝘏𝘦𝘵𝘦𝘳𝘢",
+      "displayName": "𝘏𝘦𝘵𝘦𝘳𝘢"
+    },
+    {
+      "emoji": "🚹",
+      "roleName": "🗿┃𝘏𝘦𝘵𝘦𝘳𝘰",
+      "displayName": "𝘏𝘦𝘵𝘦𝘳𝘰"
+    },
+    {
+      "emoji": "👩",
+      "roleName": "👩┃𝘔𝘶𝘫𝘦𝘳",
+      "displayName": "𝘔𝘶𝘫𝘦𝘳"
+    },
+    {
+      "emoji": "👨",
+      "roleName": "👨┃𝘏𝘰𝘮𝘣𝘳𝘦",
+      "displayName": "𝘏𝘰𝘮𝘣𝘳𝘦"
+    }
+  ]
+}
